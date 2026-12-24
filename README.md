@@ -6,7 +6,7 @@
 <h3 align="center">Développeur Full-Stack & Pentester Éthique</h3>
 
 <p align="center">
-  <i>« Observez. Déduisez. Aucun détail ne compte pour rien. »</i>
+  <i>« Observez. Déduisez. Aucun détail a laissez. »</i>
 </p>
 
 ---
