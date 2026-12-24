@@ -23,13 +23,26 @@ Mon approche repose sur l'observation fine et la déduction : ne rien tenir pour
 
 ## 🧠 Compétences
 
-| Catégorie | Compétences |
-|---|---|
-| **Langages & scripting** | TypeScript · JavaScript · Python · PHP · PowerShell · Bash · HTML · CSS · Markdown |
-| **Frameworks & runtime** | Node.js · Express · Astro · Vue · Vite · Electron · Tailwind CSS · Bootstrap · npm |
-| **Infra & auto-hébergement** | Linux · Docker · Nginx · Apache · Cloudflare · Proxmox VE · Git · GitHub |
-| **Bases de données** | MySQL · SQLite · Redis |
-| **Sécurité & OSINT** | Pentest web/API · OSINT/CSINT · OWASP Top 10 · Burp Suite · Nmap · Wireshark · Tor · OPSEC |
+<p align="center">
+  <!-- Skill badges via Skill Icons -->
+  <img src="https://skillicons.dev/icons?i=ts,js,python,php,bash,html,css,mysql,redis,docker,linux,nginx,git,github,nodejs,express,astro,vite,tailwind,bootstrap&perline=10&theme=dark" />
+</p>
+
+<p align="center">
+  <!-- Shield badges for key tools -->
+  <a href="https://github.com/features/security">
+    <img src="https://img.shields.io/badge/OWASP%20Top%2010-ff6000?style=for-the-badge&logo=owasp&logoColor=white" />
+  </a>
+  <a href="https://nmap.org">
+    <img src="https://img.shields.io/badge/Nmap-39ff14?style=for-the-badge&logo=nmap&logoColor=000000" />
+  </a>
+  <a href="https://www.burpsuite.com">
+    <img src="https://img.shields.io/badge/Burp%20Suite-ff9f1c?style=for-the-badge&logo=burpsuite&logoColor=black" />
+  </a>
+  <a href="https://git-scm.com">
+    <img src="https://img.shields.io/badge/Git-fc6c61?style=for-the-badge&logo=git&logoColor=white" />
+  </a>
+</p>
 
 ---
 
