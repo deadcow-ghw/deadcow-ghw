@@ -1,74 +1,74 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/STATUT-ACTIF-8B0000?style=for-the-badge&logo=ghost" alt="Statut actif" />
-  <img src="https://img.shields.io/badge/LIEU-France-8B0000?style=for-the-badge&logo=france" alt="France" />
+  <img src="https://via.placeholder.com/1200x300/8B0000/FFFFFF?text=deadcow.ghw+%7C+Le+Mentalist+du+code+%E2%98%BA+%7C+Observez.+D%C3%A9duisez." width="100%" alt="Banner Mentalist - Patrick Jane" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/STATUT-ACTIF-8B0000?style=for-the-badge&logo=ghost" alt="Statut" />
+  <img src="https://img.shields.io/badge/LIEU-France-8B0000?style=for-the-badge&logo=france" alt="Lieu" />
   <img src="https://img.shields.io/badge/SP%C3%89CIALIT%C3%89-D%C3%A9duction%20%26%20Observation-8B0000?style=for-the-badge&logo=detective" alt="Spécialité" />
 </p>
 
 <h1 align="center">☺ deadcow.ghw</h1>
-<h3 align="center">Le Mentalist du code — je vois ce que les autres ne voient pas.</h3>
+<h3 align="center">Le Mentalist du code — je remarque ce que personne d'autre ne voit.</h3>
 
 <p align="center">
-  <i>« Observez. Déduisez. Ne négligez aucun détail. »</i>
+  <i>« Observez. Déduisez. Aucun détail ne compte pour rien. »</i>
 </p>
 
 ---
 
-## 🕵️‍♂️ DOSSIER 01 — L'OBSERVATEUR
+## 🕵️‍♂️ Qui je suis
 
-| | |
-|---|---|
-| **Nom** | Hippolyte (`deadcow.ghw`) |
-| **Rôle** | Développeur Full-Stack & Pentester Éthique |
-| **Secteur** | France • cDc (CDCLEAK) |
-| **Méthode** | Observation fine • Déduction • OSINT/CSINT • Hardening |
-| **Credo** | Ce qui est caché finit toujours par apparaître. |
+Salut, je suis Hippolyte, aka `deadcow.ghw`. Je vis en France et je suis le fondateur de **cDc (CDCLEAK)**.
 
-Je transforme des idées en applications web, desktop et Android, des outils de sécurité, des scripts et des services auto-hébergés. Du côté obscur, j'audite : pentest web/API (XSS, SQLi, IDOR, auth/RBAC), OSINT/CSINT et hardening Linux/VPS.
+Au quotidien, je développe des applications web, desktop et Android, des outils de sécurité, des scripts et des services auto-hébergés. Du côté de l'audit, je fais du pentest web/API (XSS, SQLi, IDOR, auth/RBAC), de l'OSINT/CSINT et du hardening Linux/VPS.
+
+Mon approche, c'est un peu celle de Patrick Jane : observer attentivement, déduire logiquement, et ne jamais négliger le moindre détail. Ce qui est caché finit toujours par apparaître.
 
 ---
 
-## 🧠 DOSSIER 02 — LE MIND PALACE (STACK)
+## 🧠 Ce que je maîtrise
 
-**Langages & Scripting**
+### Langages & Scripting
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,python,php,powershell,bash,html,css,md&perline=9&theme=dark" />
 </p>
 
-**Frameworks & Runtime**
+### Frameworks & Runtime
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=nodejs,express,astro,vue,vite,electron,tailwind,bootstrap,npm&perline=9&theme=dark" />
 </p>
 
-**Infra & Self-Hosting**
+### Infra & Self-Hosting
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=linux,docker,nginx,apache,cloudflare,proxmox,git,github&perline=8&theme=dark" />
 </p>
 
-**Bases de Données**
+### Bases de données
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=mysql,sqlite,redis&perline=6&theme=dark" />
 </p>
 
-**Cybersécurité & OSINT**
+### Cybersécurité & OSINT
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PENTEST-WEB_API-ff2a63?style=flat-square" />
-  <img src="https://img.shields.io/badge/OSINT-CSINT-00f5ff?style=flat-square" />
-  <img src="https://img.shields.io/badge/OWASP-TOP_10-fe6000?style=flat-square" />
-  <img src="https://img.shields.io/badge/Burp-Suite-ff9f1c?style=flat-square" />
-  <img src="https://img.shields.io/badge/Nmap_Wireshark-39ff14?style=flat-square" />
-  <img src="https://img.shields.io/badge/Tor_OPSEC-a855f7?style=flat-square&labelColor=000000" />
+  <img src="https://img.shields.io/badge/PENTEST-WEB_API-ff2a63?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/OSINT-CSINT-00f5ff?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/OWASP-TOP_10-fe6000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Burp-Suite-ff9f1c?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Nmap_Wireshark-39ff14?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Tor_OPSEC-a855f7?style=for-the-badge&labelColor=000000" />
 </p>
 
 ---
 
-## 📁 DOSSIER 03 — LES AFFAIRES (PROJETS)
+## 📁 Mes affaires (projets)
 
-Chaque affaire est un dossier classé. Aucune ne reste en suspens.
+Chaque projet est un dossier classé. Aucun ne reste en suspens.
 
 | Dossier | Affaire | Lien |
 |---|---|---|
@@ -81,7 +81,7 @@ Chaque affaire est un dossier classé. Aucune ne reste en suspens.
 
 ---
 
-## 📊 DOSSIER 04 — LES PREUVES (STATS)
+## 📊 Les preuves (stats)
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=deadcow-ghw&show_icons=true&bg_color=0a0a0a&title_color=8B0000&text_color=e2e8f0&icon_color=ff2a63&border_color=2a2a2a&include_all_commits=true&count_private=true&rank_icon=github" />
@@ -98,7 +98,7 @@ Chaque affaire est un dossier classé. Aucune ne reste en suspens.
 
 ---
 
-## 🔗 ENTRER EN CONTACT
+## 🔗 Entrer en contact
 
 <p align="center">
   <a href="https://hippolytedev.ru/"><img src="https://img.shields.io/badge/PORTEFOLIO-hippolytedev.ru-39ff14?style=for-the-badge&logo=linux" /></a>
@@ -108,10 +108,6 @@ Chaque affaire est un dossier classé. Aucune ne reste en suspens.
 </p>
 
 ---
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/deadcow-ghw/deadcow-ghw/output/pacman-contribution-graph-dark.svg" alt="Contribution graph" />
-</p>
 
 <p align="center">
   <b>☺ deadcow.ghw</b> — L'esprit observe. Le code déduit. Les affaires se classent.
