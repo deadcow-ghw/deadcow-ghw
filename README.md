@@ -1,158 +1,122 @@
-<div align="center">
+<p align="center">
+  <img src="https://img.shields.io/badge/STATUT-ACTIF-8B0000?style=for-the-badge&logo=ghost" alt="Statut actif" />
+  <img src="https://img.shields.io/badge/LIEU-France-8B0000?style=for-the-badge&logo=france" alt="France" />
+  <img src="https://img.shields.io/badge/SP%C3%89CIALIT%C3%89-D%C3%A9duction%20%26%20Observation-8B0000?style=for-the-badge&logo=detective" alt="Spécialité" />
+</p>
 
-<img src="./assets/arcade-hero.svg" width="100%" alt="Hippolyte / DEADCOW.GHW"/>
+<h1 align="center">☺ deadcow.ghw</h1>
+<h3 align="center">Le Mentalist du code — je vois ce que les autres ne voient pas.</h3>
 
-<br><br>
+<p align="center">
+  <i>« Observez. Déduisez. Ne négligez aucun détail. »</i>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=2600&pause=900&color=00F5FF&center=true&vCenter=true&width=800&lines=PLAYER+1%3A+Hippolyte+%2F+DEADCOW.GHW+%28%40deadcow-ghw%29;Full-Stack+Dev+%7C+TypeScript+%7C+Python+%7C+PHP+%7C+Node.js+%7C+Astro;Ethical+Pentester+%7C+OWASP+%7C+OSINT+%2F+CSINT+%7C+Security+Tools;Self-Hosting+%7C+Linux+%7C+Docker+%7C+Proxmox+VE+%7C+Nginx+%7C+Tor;Founder+%40+CDCLEAK+%7C+Build.+Audit.+Harden.+Repeat." alt="Typing"/>
+---
 
-<br>
+## 🕵️‍♂️ DOSSIER 01 — L'OBSERVATEUR
 
-<a href="https://github.com/deadcow-ghw">
-  <img src="https://komarev.com/ghpvc/?username=deadcow-ghw&style=for-the-badge&color=00f5ff&label=PLAYERS+CONNECTED&labelColor=0b1024" alt="Profile Views"/>
-</a>
-<a href="https://hippolytedev.ru">
-  <img src="https://img.shields.io/badge/PORTFOLIO-HIPPOLYTEDEV.RU-39ff14?style=for-the-badge&labelColor=0b1024&logo=linux&logoColor=39ff14" alt="Portfolio"/>
-</a>
-<a href="https://discord.gg/cdcleak">
-  <img src="https://img.shields.io/badge/GUILD-CDCLEAK-ff2a85?style=for-the-badge&labelColor=0b1024&logo=discord&logoColor=ff2a85" alt="CDCLEAK"/>
-</a>
+| | |
+|---|---|
+| **Nom** | Hippolyte (`deadcow.ghw`) |
+| **Rôle** | Développeur Full-Stack & Pentester Éthique |
+| **Secteur** | France • cDc (CDCLEAK) |
+| **Méthode** | Observation fine • Déduction • OSINT/CSINT • Hardening |
+| **Credo** | Ce qui est caché finit toujours par apparaître. |
 
-</div>
+Je transforme des idées en applications web, desktop et Android, des outils de sécurité, des scripts et des services auto-hébergés. Du côté obscur, j'audite : pentest web/API (XSS, SQLi, IDOR, auth/RBAC), OSINT/CSINT et hardening Linux/VPS.
 
-<br>
+---
 
-<img src="./assets/arcade-pacman-divider.svg" width="100%" alt=""/>
+## 🧠 DOSSIER 02 — LE MIND PALACE (STACK)
 
-## `STAGE 01 // WHOAMI`
+**Langages & Scripting**
 
-<div align="center">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,python,php,powershell,bash,html,css,md&perline=9&theme=dark" />
+</p>
 
-<img src="./assets/arcade-player-card.svg" width="100%" alt="Player 1 Select - Hippolyte / deadcow-ghw"/>
+**Frameworks & Runtime**
 
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,astro,vue,vite,electron,tailwind,bootstrap,npm&perline=9&theme=dark" />
+</p>
 
-```text
-> [PLAYER_01] Hippolyte (deadcow.ghw) - Dev Full-Stack & Pentester Ethique (France)
-> [BUILD]     Apps web, desktop et Android, outils secu, scripts et services auto-heberges.
-> [OFFSEC]    Pentest web/API (XSS, SQLi, IDOR, auth/RBAC), OSINT/CSINT et hardening Linux/VPS.
-> [INFRA]     Linux, Docker, Proxmox VE, Nginx, Cloudflare, Tor et Pterodactyl.
-> [GUILD]     Fondateur de CDCLEAK (dev, tech et cybersecurite).
-```
+**Infra & Self-Hosting**
 
-<br>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,docker,nginx,apache,cloudflare,proxmox,git,github&perline=8&theme=dark" />
+</p>
 
-<img src="./assets/arcade-pacman-divider.svg" width="100%" alt=""/>
+**Bases de Données**
 
-## `STAGE 02 // STACK & SKILLS`
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,redis&perline=6&theme=dark" />
+</p>
 
-<div align="center">
+**Cybersécurité & OSINT**
 
-<img src="./assets/arcade-skills-hud.svg" width="100%" alt="Skill Matrix - Hippolyte / DEADCOW.GHW"/>
+<p align="center">
+  <img src="https://img.shields.io/badge/PENTEST-WEB_API-ff2a63?style=flat-square" />
+  <img src="https://img.shields.io/badge/OSINT-CSINT-00f5ff?style=flat-square" />
+  <img src="https://img.shields.io/badge/OWASP-TOP_10-fe6000?style=flat-square" />
+  <img src="https://img.shields.io/badge/Burp-Suite-ff9f1c?style=flat-square" />
+  <img src="https://img.shields.io/badge/Nmap_Wireshark-39ff14?style=flat-square" />
+  <img src="https://img.shields.io/badge/Tor_OPSEC-a855f7?style=flat-square&labelColor=000000" />
+</p>
 
-</div>
+---
 
-<br>
+## 📁 DOSSIER 03 — LES AFFAIRES (PROJETS)
 
-<div align="center">
+Chaque affaire est un dossier classé. Aucune ne reste en suspens.
 
-| `MODULE` | `TECHNOLOGIES` |
-| :--- | :--- |
-| **`01 // Langages & Scripting`** | <img src="https://skillicons.dev/icons?i=ts,js,python,php,powershell,bash,html,css,md&perline=9&theme=dark" alt="Languages"/> |
-| **`02 // Frameworks & Runtime`** | <img src="https://skillicons.dev/icons?i=nodejs,express,astro,vue,vite,electron,tailwind,bootstrap,npm&perline=9&theme=dark" alt="Frameworks"/> |
-| **`03 // Infra & Self-Hosting`** | <img src="https://skillicons.dev/icons?i=linux,docker,nginx,apache,cloudflare,proxmox,git,github&perline=8&theme=dark" alt="Infrastructure"/> |
-| **`04 // Bases de Donnees`** | <img src="https://skillicons.dev/icons?i=mysql,sqlite,redis&perline=6&theme=dark" alt="Databases"/> |
-| **`05 // Cybersecurite & OSINT`** | <img src="https://img.shields.io/badge/PENTEST-WEB_%26_API-ff2a85?style=flat-square&labelColor=0b1024" alt="Pentest"/> <img src="https://img.shields.io/badge/OSINT-CSINT-00f5ff?style=flat-square&labelColor=0b1024" alt="OSINT"/> <img src="https://img.shields.io/badge/OWASP-TOP_10-ffe600?style=flat-square&labelColor=0b1024" alt="OWASP"/> <img src="https://img.shields.io/badge/BURP-SUITE-ff9f1c?style=flat-square&labelColor=0b1024" alt="Burp Suite"/> <img src="https://img.shields.io/badge/NMAP-WIRESHARK-39ff14?style=flat-square&labelColor=0b1024" alt="Nmap & Wireshark"/> <img src="https://img.shields.io/badge/TOR-E2EE_%26_OPSEC-a855f7?style=flat-square&labelColor=0b1024&logo=torproject&logoColor=a855f7" alt="Tor & OPSEC"/> |
+| Dossier | Affaire | Lien |
+|---|---|---|
+| **[01] Deadcow-App** | Boîte à outils Android RF / IR-Storm / BLE / NFC et audit matériel sans root (GPLv3) | <a href="https://github.com/deadcow-ghw/Deadcow-App"><img src="https://img.shields.io/badge/GITHUB-REPO-00f5ff?style=for-the-badge&logo=github" /></a> |
+| **[02] Deadcord** | Client Discord durci : Tor par défaut (Fail-Closed), multi-comptes isolés, E2EE AES-256 et Vencord | <a href="https://github.com/deadcow-ghw/Deadcord"><img src="https://img.shields.io/badge/GITHUB-REPO-ff2a63?style=for-the-badge&logo=github" /></a> |
+| **[03] Deadcow-Store** | Portail et gestionnaire de paquets signés SHA-256 pour les apps Deadcow (Android & Desktop) | <a href="https://github.com/deadcow-ghw/Deadcow-Store"><img src="https://img.shields.io/badge/GITHUB-REPO-fe6000?style=for-the-badge&logo=github" /></a> |
+| **[04] CDC LEARN** | 260 cours cybersécurité & dev, labs Docker et challenges CTF | <a href="https://learn.cdcleak.lol/"><img src="https://img.shields.io/badge/EN LIGNE-39ff14?style=for-the-badge" /></a> |
+| **[05] CDC Mail** | Webmail PGP et adresses temporaires anti-spam, sans logs IP, conforme RGPD | <a href="https://mail.cdcleak.lol/"><img src="https://img.shields.io/badge/EN LIGNE-a855f7?style=for-the-badge" /></a> |
+| **[06] Portfolio** | Site Astro : projets, stack, audits sécurité et télémétrie serveur | <a href="https://hippolytedev.ru/"><img src="https://img.shields.io/badge/PORTEFOLIO-00f5ff?style=for-the-badge" /></a> |
 
-</div>
+---
 
-<br>
+## 📊 DOSSIER 04 — LES PREUVES (STATS)
 
-<img src="./assets/arcade-pacman-divider.svg" width="100%" alt=""/>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=deadcow-ghw&show_icons=true&bg_color=0a0a0a&title_color=8B0000&text_color=e2e8f0&icon_color=ff2a63&border_color=2a2a2a&include_all_commits=true&count_private=true&rank_icon=github" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=deadcow-ghw&layout=compact&bg_color=0a0a0a&title_color=8B0000&text_color=e2e8f0&icon_color=ff2a63&border_color=2a2a2a&langs_count=8" />
+</p>
 
-## `STAGE 03 // PROJECTS`
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=deadcow-ghw&background=0a0a0a&border=2a2a2a&ring=8B0000&fire=ff2a63&currStreakNum=ff2a63&sideNums=e2e8f0&sideLabels=39ff14&sideLabelBorders=00f5ff&dates=2A2A2A" />
+</p>
 
-<div align="center">
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=deadcow-ghw&bg_color=0a0a0a&color=8B0000&line=ff2a63&area=true&area_color=a855f7&border_color=2a2a2a&custom_title=deadcow.ghw%20//%20Contribution%20Graph" />
+</p>
 
-<img src="./assets/arcade-cartridges.svg" width="100%" alt="Projects"/>
+---
 
-</div>
+## 🔗 ENTRER EN CONTACT
 
-<br>
+<p align="center">
+  <a href="https://hippolytedev.ru/"><img src="https://img.shields.io/badge/PORTEFOLIO-hippolytedev.ru-39ff14?style=for-the-badge&logo=linux" /></a>
+  <a href="https://discord.gg/cdcleak"><img src="https://img.shields.io/badge/DISCORD-CDCLEAK-ff2a63?style=for-the-badge&logo=discord" /></a>
+  <a href="mailto:ghw@cdcleak.lol"><img src="https://img.shields.io/badge/EMAIL-ghw@cdcleak.lol-a855f7?style=for-the-badge&logo=protonmail" /></a>
+  <a href="https://www.tiktok.com/@deadcowghw"><img src="https://img.shields.io/badge/TIKTOK-@deadcowghw-fe6000?style=for-the-badge&logo=tiktok" /></a>
+</p>
 
-<div align="center">
+---
 
-| `SLOT` | `DESCRIPTION` | `LINK` |
-| :--- | :--- | :---: |
-| **`[01] Deadcow-App`** | Boite a outils Android RF / IR-Storm / BLE / NFC et audit materiel sans root (GPLv3) | [![Repo](https://img.shields.io/badge/GITHUB-REPO-00f5ff?style=flat-square&labelColor=0b1024&logo=github&logoColor=00f5ff)](https://github.com/deadcow-ghw/Deadcow-App) |
-| **`[02] Deadcord`** | Client Discord durci : Tor par defaut (Fail-Closed), multi-comptes isole, E2EE AES-256 et Vencord | [![Repo](https://img.shields.io/badge/GITHUB-REPO-ff2a85?style=flat-square&labelColor=0b1024&logo=github&logoColor=ff2a85)](https://github.com/deadcow-ghw/Deadcord) |
-| **`[03] Deadcow-Store`** | Portail et gestionnaire de paquets signe SHA-256 pour les apps Deadcow (Android & Desktop) | [![Repo](https://img.shields.io/badge/GITHUB-REPO-ffe600?style=flat-square&labelColor=0b1024&logo=github&logoColor=ffe600)](https://github.com/deadcow-ghw/Deadcow-Store) |
-| **`[04] CDC LEARN`** | 260 cours cybersecurite & dev, labs Docker et challenges CTF | [![Live](https://img.shields.io/badge/WEB-LIVE-39ff14?style=flat-square&labelColor=0b1024)](https://learn.cdcleak.lol/) |
-| **`[05] CDC Mail`** | Webmail PGP et adresses temporaires anti-spam, sans logs IP et conforme RGPD | [![Live](https://img.shields.io/badge/WEB-LIVE-a855f7?style=flat-square&labelColor=0b1024)](https://mail.cdcleak.lol/) |
-| **`[06] Portfolio`** | Site Astro : projets, stack, audits secu et telemetrie serveur | [![Live](https://img.shields.io/badge/LIVE-HIPPOLYTEDEV.RU-00f5ff?style=flat-square&labelColor=0b1024)](https://hippolytedev.ru/) |
+<p align="center">
+  <img src="https://raw.githubusercontent.com/deadcow-ghw/deadcow-ghw/output/pacman-contribution-graph-dark.svg" alt="Contribution graph" />
+</p>
 
-</div>
+<p align="center">
+  <b>☺ deadcow.ghw</b> — L'esprit observe. Le code déduit. Les affaires se classent.
+</p>
 
-<br>
-
-<img src="./assets/arcade-pacman-divider.svg" width="100%" alt=""/>
-
-## `STAGE 04 // CONTRIBUTIONS`
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/deadcow-ghw/deadcow-ghw/output/pacman-contribution-graph-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/deadcow-ghw/deadcow-ghw/output/pacman-contribution-graph.svg" />
-  <img alt="Pac-Man Contribution Graph" src="https://raw.githubusercontent.com/deadcow-ghw/deadcow-ghw/output/pacman-contribution-graph-dark.svg" width="100%" />
-</picture>
-
-</div>
-
-<br>
-
-<img src="./assets/arcade-pacman-divider.svg" width="100%" alt=""/>
-
-## `STAGE 05 // STATS`
-
-<div align="center">
-
-<img height="178" src="https://github-readme-stats.vercel.app/api?username=deadcow-ghw&show_icons=true&bg_color=0b1024&title_color=00f5ff&icon_color=ff2a85&text_color=e2e8f0&border_color=25305c&include_all_commits=true&count_private=true&rank_icon=github" alt="GitHub Stats"/>
-<img height="178" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deadcow-ghw&layout=compact&bg_color=0b1024&title_color=ffe600&text_color=e2e8f0&border_color=25305c&langs_count=8" alt="Top Languages"/>
-
-<br><br>
-
-<img src="https://streak-stats.demolab.com?user=deadcow-ghw&background=0B1024&border=25305C&stroke=25305C&ring=00F5FF&fire=FF2A85&currStreakNum=FFE600&sideNums=E2E8F0&currStreakLabel=39FF14&sideLabels=00F5FF&dates=94A3B8" alt="GitHub Streak"/>
-
-<br><br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=deadcow-ghw&bg_color=0b1024&color=00f5ff&line=ff2a85&point=ffe600&area=true&area_color=a855f7&border_color=25305c&custom_title=deadcow-ghw%20//%20CONTRIBUTION%20GRAPH" width="100%" alt="GitHub Activity Graph"/>
-
-</div>
-
-<br>
-
-<img src="./assets/arcade-pacman-divider.svg" width="100%" alt=""/>
-
-## `CONNECT`
-
-<div align="center">
-
-<a href="https://hippolytedev.ru">
-  <img src="https://img.shields.io/badge/PORTFOLIO-hippolytedev.ru-39ff14?style=for-the-badge&logo=linux&logoColor=39ff14&labelColor=0b1024" alt="Portfolio"/>
-</a>
-<a href="https://discord.gg/cdcleak">
-  <img src="https://img.shields.io/badge/DISCORD-CDCLEAK-00f5ff?style=for-the-badge&logo=discord&logoColor=00f5ff&labelColor=0b1024" alt="Discord CDCLEAK"/>
-</a>
-<a href="mailto:ghw@cdcleak.lol">
-  <img src="https://img.shields.io/badge/EMAIL-ghw%40cdcleak.lol-ff2a85?style=for-the-badge&logo=protonmail&logoColor=ff2a85&labelColor=0b1024" alt="Email"/>
-</a>
-<a href="https://www.tiktok.com/@deadcowghw">
-  <img src="https://img.shields.io/badge/TIKTOK-%40deadcowghw-ffe600?style=for-the-badge&logo=tiktok&logoColor=ffe600&labelColor=0b1024" alt="TikTok"/>
-</a>
-
-<br><br>
-
-<img src="./assets/arcade-footer.svg" width="100%" alt="Hippolyte / deadcow-ghw"/>
-
-</div>
+<!--
+**deadcow-ghw/deadcow-ghw** is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+-->
