@@ -1,11 +1,12 @@
 <p align="center">
-  <img src="https://via.placeholder.com/1200x300/8B0000/FFFFFF?text=deadcow.ghw+%7C+Le+Mentalist+du+code+%E2%98%BA+%7C+Observez.+D%C3%A9duisez." width="100%" alt="Banner Mentalist - Patrick Jane" />
+  <img src="assets/mentalist-banner.svg" width="100%" alt="Banner Mentalist - deadcow.ghw" />
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/STATUT-ACTIF-8B0000?style=for-the-badge&logo=ghost" alt="Statut" />
   <img src="https://img.shields.io/badge/LIEU-France-8B0000?style=for-the-badge&logo=france" alt="Lieu" />
-  <img src="https://img.shields.io/badge/SP%C3%89CIALIT%C3%89-D%C3%A9duction%20%26%20Observation-8B0000?style=for-the-badge&logo=detective" alt="Spécialité" />
+  <img src="https://img.shields.io/badge/ROLE-Dev%20Full--Stack%20%26%20Pentester-8B0000?style=for-the-badge&logo=detective" alt="Rôle" />
+  <img src="https://img.shields.io/badge/cDc-Co--fondateur-8B0000?style=for-the-badge&logo=github" alt="cDc" />
 </p>
 
 <h1 align="center">☺ deadcow.ghw</h1>
@@ -17,31 +18,31 @@
 
 ---
 
-## 🕵️‍♂️ Qui je suis
+## ☺ À propos
 
-Salut, je suis Hippolyte, aka `deadcow.ghw`. Je vis en France et je suis le fondateur de **cDc (CDCLEAK)**.
+Salut, je suis Hippolyte. **Co-fondateur de cDc (CDCLEAK)**, basé en France.
 
-Au quotidien, je développe des applications web, desktop et Android, des outils de sécurité, des scripts et des services auto-hébergés. Du côté de l'audit, je fais du pentest web/API (XSS, SQLi, IDOR, auth/RBAC), de l'OSINT/CSINT et du hardening Linux/VPS.
+Je développe des applications web, desktop et Android, des outils de sécurité, des scripts et des services auto-hébergés. Du côté de l'audit, je fais du pentest web/API (XSS, SQLi, IDOR, auth/RBAC), de l'OSINT/CSINT et du hardening Linux/VPS.
 
-Mon approche, c'est un peu celle de Patrick Jane : observer attentivement, déduire logiquement, et ne jamais négliger le moindre détail. Ce qui est caché finit toujours par apparaître.
+Ma méthode, c'est un peu celle de Patrick Jane : observer attentivement ce que les autres négligent, déduire logiquement, et ne jamais laisser passer le moindre détail. Comme le smiley de Red John, ce qui est caché finit toujours par se révéler.
 
 ---
 
-## 🧠 Ce que je maîtrise
+## 🧠 Compétences
 
-### Langages & Scripting
+### Langages & scripting
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,python,php,powershell,bash,html,css,md&perline=9&theme=dark" />
 </p>
 
-### Frameworks & Runtime
+### Frameworks & runtime
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=nodejs,express,astro,vue,vite,electron,tailwind,bootstrap,npm&perline=9&theme=dark" />
 </p>
 
-### Infra & Self-Hosting
+### Infra & auto-hébergement
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=linux,docker,nginx,apache,cloudflare,proxmox,git,github&perline=8&theme=dark" />
@@ -53,7 +54,7 @@ Mon approche, c'est un peu celle de Patrick Jane : observer attentivement, dédu
   <img src="https://skillicons.dev/icons?i=mysql,sqlite,redis&perline=6&theme=dark" />
 </p>
 
-### Cybersécurité & OSINT
+### Sécurité & OSINT
 
 <p align="center">
   <img src="https://img.shields.io/badge/PENTEST-WEB_API-ff2a63?style=for-the-badge" />
@@ -66,22 +67,37 @@ Mon approche, c'est un peu celle de Patrick Jane : observer attentivement, dédu
 
 ---
 
-## 📁 Mes affaires (projets)
+## 📁 Projets
 
-Chaque projet est un dossier classé. Aucun ne reste en suspens.
+Chaque affaire est un dossier classé. Aucun ne reste en suspens.
 
-| Dossier | Affaire | Lien |
-|---|---|---|
-| **[01] Deadcow-App** | Boîte à outils Android RF / IR-Storm / BLE / NFC et audit matériel sans root (GPLv3) | <a href="https://github.com/deadcow-ghw/Deadcow-App"><img src="https://img.shields.io/badge/GITHUB-REPO-00f5ff?style=for-the-badge&logo=github" /></a> |
-| **[02] Deadcord** | Client Discord durci : Tor par défaut (Fail-Closed), multi-comptes isolés, E2EE AES-256 et Vencord | <a href="https://github.com/deadcow-ghw/Deadcord"><img src="https://img.shields.io/badge/GITHUB-REPO-ff2a63?style=for-the-badge&logo=github" /></a> |
-| **[03] Deadcow-Store** | Portail et gestionnaire de paquets signés SHA-256 pour les apps Deadcow (Android & Desktop) | <a href="https://github.com/deadcow-ghw/Deadcow-Store"><img src="https://img.shields.io/badge/GITHUB-REPO-fe6000?style=for-the-badge&logo=github" /></a> |
-| **[04] CDC LEARN** | 260 cours cybersécurité & dev, labs Docker et challenges CTF | <a href="https://learn.cdcleak.lol/"><img src="https://img.shields.io/badge/EN LIGNE-39ff14?style=for-the-badge" /></a> |
-| **[05] CDC Mail** | Webmail PGP et adresses temporaires anti-spam, sans logs IP, conforme RGPD | <a href="https://mail.cdcleak.lol/"><img src="https://img.shields.io/badge/EN LIGNE-a855f7?style=for-the-badge" /></a> |
-| **[06] Portfolio** | Site Astro : projets, stack, audits sécurité et télémétrie serveur | <a href="https://hippolytedev.ru/"><img src="https://img.shields.io/badge/PORTEFOLIO-00f5ff?style=for-the-badge" /></a> |
+### Deadcow-App
+Boîte à outils Android pour l'expérimentation radio : IR, universal DB, BLE, BadUSB, scripts HID. Audit matériel sans root. Dédié à la communauté cDc et Deadcow.  
+[🔗 Voir le dépôt](https://github.com/deadcow-ghw/Deadcow-App) · Kotlin · GPLv3
+
+### Deadcord
+Client Discord durci. Routage Tor obligatoire (Fail-Closed), multi-comptes isolés, chiffrement E2EE AES-256, intégration Vencord. Linux, Windows et Android.  
+[🔗 Voir le dépôt](https://github.com/deadcow-ghw/Deadcord) · JavaScript
+
+### Deadcow-Store
+Portail et gestionnaire de paquets signés SHA-256 pour les applications Deadcow (Android & Desktop).  
+[🔗 Voir le dépôt](https://github.com/deadcow-ghw/Deadcow-Store)
+
+### CDC LEARN
+Plateforme de formation cybersécurité et développement par cDc FR. 260 cours, labs Docker interactifs et challenges CTF légaux.  
+[🔗 learn.cdcleak.lol/](https://learn.cdcleak.lol/)
+
+### CDC Mail
+Webmail PGP et adresses temporaires anti-spam. Sans logs IP, zéro trackers, conforme RGPD.  
+[🔗 mail.cdcleak.lol/](https://mail.cdcleak.lol/)
+
+### Portfolio
+Site Astro présentant les projets, la stack, les audits sécurité et la télémétrie serveur.  
+[🔗 hippolytedev.ru/](https://hippolytedev.ru/)
 
 ---
 
-## 📊 Les preuves (stats)
+## 📊 Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=deadcow-ghw&show_icons=true&bg_color=0a0a0a&title_color=8B0000&text_color=e2e8f0&icon_color=ff2a63&border_color=2a2a2a&include_all_commits=true&count_private=true&rank_icon=github" />
@@ -92,13 +108,9 @@ Chaque projet est un dossier classé. Aucun ne reste en suspens.
   <img src="https://streak-stats.demolab.com?user=deadcow-ghw&background=0a0a0a&border=2a2a2a&ring=8B0000&fire=ff2a63&currStreakNum=ff2a63&sideNums=e2e8f0&sideLabels=39ff14&sideLabelBorders=00f5ff&dates=2A2A2A" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=deadcow-ghw&bg_color=0a0a0a&color=8B0000&line=ff2a63&area=true&area_color=a855f7&border_color=2a2a2a&custom_title=deadcow.ghw%20//%20Contribution%20Graph" />
-</p>
-
 ---
 
-## 🔗 Entrer en contact
+## 🔗 Contact
 
 <p align="center">
   <a href="https://hippolytedev.ru/"><img src="https://img.shields.io/badge/PORTEFOLIO-hippolytedev.ru-39ff14?style=for-the-badge&logo=linux" /></a>
@@ -110,7 +122,7 @@ Chaque projet est un dossier classé. Aucun ne reste en suspens.
 ---
 
 <p align="center">
-  <b>☺ deadcow.ghw</b> — L'esprit observe. Le code déduit. Les affaires se classent.
+  <b>☺ deadcow.ghw</b> — Co-fondateur cDc · Le Mentalist du code · L'esprit observe, le code déduit, les affaires se classent.
 </p>
 
 <!--
