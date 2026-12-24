@@ -6,7 +6,7 @@
 <h3 align="center">Développeur Full-Stack & Pentester Éthique</h3>
 
 <p align="center">
-  <i>« Observez. Déduisez. Aucun détail a laissez. »</i>
+  <i>« Observez. Déduisez. Aucun détail ne compte pour rien. »</i>
 </p>
 
 ---
@@ -24,12 +24,12 @@ Mon approche repose sur l'observation fine et la déduction : ne rien tenir pour
 ## 🧠 Compétences
 
 <p align="center">
-  <!-- Skill badges via Skill Icons -->
+  <!-- Skill icons -->
   <img src="https://skillicons.dev/icons?i=ts,js,python,php,bash,html,css,mysql,redis,docker,linux,nginx,git,github,nodejs,express,astro,vite,tailwind,bootstrap&perline=10&theme=dark" />
 </p>
 
 <p align="center">
-  <!-- Shield badges for key tools -->
+  <!-- Shield badges clés -->
   <a href="https://github.com/features/security">
     <img src="https://img.shields.io/badge/OWASP%20Top%2010-ff6000?style=for-the-badge&logo=owasp&logoColor=white" />
   </a>
