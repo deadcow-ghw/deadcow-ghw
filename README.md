@@ -73,7 +73,19 @@ Mon approche repose sur l'observation fine et la déduction : ne rien tenir pour
 ---
 
 <p align="center">
+  <!-- Compteur de vues -->
+  <a href="https://github.com/deadcow-ghw">
+    <img src="https://komarev.com/ghpvc/?username=deadcow-ghw&style=for-the-badge&color=00f5ff&label=PLAYERS+CONNECTED&labelColor=0b1024" alt="Profile views" />
+  </a>
+</p>
+
+<p align="center">
   <b>deadcow.ghw</b> · Co-fondateur cDc · France · L'esprit observe, le code déduit.
+</p>
+
+<!--
+**deadcow-ghw/deadcow-ghw** is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+-->
 </p>
 
 <!--
